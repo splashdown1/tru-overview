@@ -13,15 +13,13 @@ A gap stays a gap.
 
 ## Start here
 
-The current public door is the **Shelf**, not any older monorepo or holographic build.
+The current public door is the **Shelf**.
 
 | Resource | Purpose | Link |
 |----------|---------|------|
 | **Shelf** | Catalog of public offline lanes | [tru-shelf](https://github.com/splashdown1/tru-shelf) · [Live](https://splashdown1.github.io/tru-shelf/) |
 | **Canonbound** | Complete KJV + Strong's, Thayer, BDB, Treasury, Nave's, Torrey | [tru-canonbound](https://github.com/splashdown1/tru-canonbound) |
 | **Lifeline** | FM 21-76 Survival (1970) + FM 21-11 First Aid (1976) | [tru-lifeline](https://github.com/splashdown1/tru-lifeline) |
-| **Search** | Local BM25 knowledge index (IndexedDB, zero network) | [tru-search-engine](https://github.com/splashdown1/tru-search-engine) |
-| **Door** | Routes the ask to the correct ship | [tru-door](https://github.com/splashdown1/tru-door) |
 
 Each public lane is one HTML file (or a minimal set).  
 Save it. If it requires a network to answer, it is not a lane.
@@ -33,29 +31,32 @@ Save it. If it requires a network to answer, it is not a lane.
 TRU is a family of self-contained, offline-first browser engines for:
 
 - Scripture lookup and study (complete King James Bible)
-- Source-bound field knowledge (survival, first aid, signals, measures, etc.)
-- Local knowledge search and portable memory
-- Transparent source labels — interpretation is labeled; missing sources produce gaps, not invention
+- Source-bound field knowledge (survival, first aid, signals, hydroponics, etc.)
+- Transparent source labels — missing sources produce gaps, not invention
 
 It is not a generic chatbot.  
 It does not send questions or history to a remote model.
 
 ---
 
-## Public surface
+## Public surface (focused)
 
-**Primary engines**
+**Core engines**
 - Canonbound — scripture
 - Lifeline — survival + first aid
-- Search engine — local BM25 index
 
-**Field cards** (examples)  
-Signal · Pantry · Wind · Tide · Breath · Prayer · Hydro · Mark · Measure · Cord · and others listed on the Shelf.
+**Primary field cards** (selected for clarity and fidelity)  
+Signal · Hydro · Prayer · Rock · Sovereign · Wind · Tide · Pantry · Watch · Heat · Forge
+
+**Other public lanes** remain available but are not the primary surface.  
+See the Shelf for the full list.
 
 **Supporting ships** (not lanes)  
-Rules · Door · Join · Radio · Harbor · Rival · Sight (pinned, not built)
+Rules · Door · Radio · Harbor · Sight (pinned, not built)
 
 Older holographic, universe, and Phase builds are preserved as lineage. They are not the current public door.
+
+**Expansion of the primary surface is frozen.** New ideas are held until the current public face is tighter and clearer.
 
 ---
 
