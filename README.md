@@ -8,6 +8,8 @@ Deterministic lookup from fixed sources. A gap stays a gap.
 [![Offline](https://img.shields.io/badge/runtime-offline--first-111827)](#design-constraints-non-negotiable)
 [![No cloud](https://img.shields.io/badge/cloud-none-166534)](#design-constraints-non-negotiable)
 
+**Live door:** [splashdown1.github.io/tru-overview](https://splashdown1.github.io/tru-overview/) (enable GitHub Pages on `main` / root if the URL is not yet 200)
+
 ---
 
 ## Start here
@@ -16,8 +18,8 @@ Deterministic lookup from fixed sources. A gap stays a gap.
 |----------|---------|------|
 | **Shelf** | Catalog of public offline lanes | [tru-shelf](https://github.com/splashdown1/tru-shelf) · [Live](https://splashdown1.github.io/tru-shelf/) |
 | **Search Engine** | Air-gapped local knowledge search | [tru-search-engine](https://github.com/splashdown1/tru-search-engine) |
-| **Lifeline** | FM 21-76 Survival + FM 21-11 First Aid | [tru-lifeline](https://github.com/splashdown1/tru-lifeline) |
-| **Canonbound** | Complete KJV + Strong’s / Thayer / BDB / Treasury | [tru-canonbound](https://github.com/splashdown1/tru-canonbound) |
+| **Lifeline** | FM 21-76 Survival + FM 21-11 First Aid | [tru-lifeline](https://github.com/splashdown1/tru-lifeline) · [Live](https://splashdown1.github.io/tru-lifeline/) |
+| **Canonbound** | Complete KJV + Strong’s / Thayer / BDB / Treasury | [tru-canonbound](https://github.com/splashdown1/tru-canonbound) · [Door](https://splashdown1.github.io/tru-canonbound/) · [Engine](https://splashdown1.github.io/tru-canonbound/TRU.html) |
 
 Each public lane is one HTML file (or a minimal set).  
 Save it. If it requires a network to answer, it is not a lane.
